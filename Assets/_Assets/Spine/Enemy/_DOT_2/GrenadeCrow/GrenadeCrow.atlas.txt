@@ -1,0 +1,223 @@
+
+GrenadeCrow.png
+size: 380,1028
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Dynamite
+  rotate: true
+  xy: 192, 364
+  size: 146, 87
+  orig: 150, 91
+  offset: 2, 2
+  index: -1
+F-wing-down
+  rotate: false
+  xy: 2, 755
+  size: 255, 65
+  orig: 263, 68
+  offset: 0, 2
+  index: -1
+F-wing-down-lv2
+  rotate: true
+  xy: 259, 769
+  size: 255, 65
+  orig: 263, 68
+  offset: 0, 2
+  index: -1
+F-wing-down-lv3
+  rotate: false
+  xy: 2, 688
+  size: 255, 65
+  orig: 263, 68
+  offset: 0, 2
+  index: -1
+F-wing-up
+  rotate: false
+  xy: 2, 958
+  size: 255, 66
+  orig: 263, 68
+  offset: 0, 1
+  index: -1
+F-wing-up-lv2
+  rotate: false
+  xy: 2, 890
+  size: 255, 66
+  orig: 263, 68
+  offset: 0, 1
+  index: -1
+F-wing-up-lv3
+  rotate: false
+  xy: 2, 822
+  size: 255, 66
+  orig: 263, 68
+  offset: 0, 1
+  index: -1
+Nade
+  rotate: false
+  xy: 192, 231
+  size: 93, 131
+  orig: 97, 135
+  offset: 2, 2
+  index: -1
+Nade_a1
+  rotate: false
+  xy: 287, 509
+  size: 91, 101
+  orig: 95, 105
+  offset: 2, 2
+  index: -1
+Nade_a2
+  rotate: false
+  xy: 268, 2
+  size: 88, 99
+  orig: 92, 103
+  offset: 2, 2
+  index: -1
+Nade_b
+  rotate: true
+  xy: 326, 917
+  size: 44, 35
+  orig: 48, 39
+  offset: 2, 2
+  index: -1
+b-eye
+  rotate: false
+  xy: 281, 365
+  size: 4, 5
+  orig: 8, 9
+  offset: 2, 2
+  index: -1
+b-foot
+  rotate: false
+  xy: 326, 832
+  size: 35, 40
+  orig: 39, 44
+  offset: 2, 2
+  index: -1
+b-wing-down
+  rotate: false
+  xy: 2, 485
+  size: 93, 201
+  orig: 94, 202
+  offset: 1, 1
+  index: -1
+b-wing-down-lv2
+  rotate: false
+  xy: 2, 282
+  size: 93, 201
+  orig: 94, 202
+  offset: 1, 1
+  index: -1
+b-wing-down-lv3
+  rotate: false
+  xy: 97, 485
+  size: 93, 201
+  orig: 94, 202
+  offset: 1, 1
+  index: -1
+b-wing-up
+  rotate: false
+  xy: 2, 79
+  size: 93, 201
+  orig: 94, 202
+  offset: 1, 1
+  index: -1
+b-wing-up-lv2
+  rotate: false
+  xy: 97, 282
+  size: 93, 201
+  orig: 94, 202
+  offset: 1, 1
+  index: -1
+b-wing-up-lv3
+  rotate: false
+  xy: 97, 79
+  size: 93, 201
+  orig: 94, 202
+  offset: 1, 1
+  index: -1
+body
+  rotate: false
+  xy: 2, 3
+  size: 135, 74
+  orig: 135, 74
+  offset: 0, 0
+  index: -1
+body-lv2
+  rotate: true
+  xy: 192, 94
+  size: 135, 74
+  orig: 135, 74
+  offset: 0, 0
+  index: -1
+body-lv3
+  rotate: true
+  xy: 281, 372
+  size: 135, 74
+  orig: 135, 74
+  offset: 0, 0
+  index: -1
+eyes-back
+  rotate: true
+  xy: 259, 723
+  size: 44, 24
+  orig: 48, 28
+  offset: 2, 2
+  index: -1
+f-eye
+  rotate: false
+  xy: 357, 501
+  size: 6, 6
+  orig: 10, 10
+  offset: 2, 2
+  index: -1
+f-foot
+  rotate: false
+  xy: 326, 874
+  size: 35, 41
+  orig: 39, 45
+  offset: 2, 2
+  index: -1
+head
+  rotate: false
+  xy: 287, 244
+  size: 70, 126
+  orig: 74, 130
+  offset: 2, 2
+  index: -1
+head-lv2
+  rotate: true
+  xy: 139, 8
+  size: 69, 125
+  orig: 74, 130
+  offset: 3, 2
+  index: -1
+head-lv3
+  rotate: false
+  xy: 268, 103
+  size: 70, 126
+  orig: 74, 130
+  offset: 2, 2
+  index: -1
+missile02
+  rotate: true
+  xy: 286, 612
+  size: 155, 92
+  orig: 160, 92
+  offset: 0, 0
+  index: -1
+missile03
+  rotate: true
+  xy: 192, 512
+  size: 174, 92
+  orig: 174, 92
+  offset: 0, 0
+  index: -1
+neb
+  rotate: false
+  xy: 326, 963
+  size: 33, 61
+  orig: 37, 65
+  offset: 2, 2
+  index: -1

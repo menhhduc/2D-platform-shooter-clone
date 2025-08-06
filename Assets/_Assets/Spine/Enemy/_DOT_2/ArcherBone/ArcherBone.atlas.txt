@@ -1,0 +1,111 @@
+
+ArcherBone.png
+size: 820,280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baoten
+  rotate: true
+  xy: 479, 0
+  size: 156, 196
+  orig: 158, 198
+  offset: 1, 1
+  index: -1
+chan1
+  rotate: true
+  xy: 719, 217
+  size: 62, 101
+  orig: 62, 101
+  offset: 0, 0
+  index: -1
+chan2
+  rotate: false
+  xy: 557, 179
+  size: 77, 100
+  orig: 77, 100
+  offset: 0, 0
+  index: -1
+cung
+  rotate: false
+  xy: 0, 132
+  size: 320, 147
+  orig: 322, 149
+  offset: 1, 1
+  index: -1
+dau
+  rotate: false
+  xy: 322, 136
+  size: 139, 143
+  orig: 139, 143
+  offset: 0, 0
+  index: -1
+day
+  rotate: true
+  xy: 0, 0
+  size: 4, 178
+  orig: 4, 178
+  offset: 0, 0
+  index: -1
+mat
+  rotate: false
+  xy: 719, 187
+  size: 75, 28
+  orig: 75, 28
+  offset: 0, 0
+  index: -1
+tay11
+  rotate: false
+  xy: 636, 185
+  size: 81, 94
+  orig: 83, 96
+  offset: 1, 1
+  index: -1
+tay12
+  rotate: false
+  xy: 179, 12
+  size: 160, 118
+  orig: 162, 120
+  offset: 1, 1
+  index: -1
+tay21
+  rotate: true
+  xy: 677, 1
+  size: 76, 79
+  orig: 78, 81
+  offset: 1, 1
+  index: -1
+tay22
+  rotate: true
+  xy: 463, 158
+  size: 121, 92
+  orig: 123, 94
+  offset: 1, 1
+  index: -1
+tay23
+  rotate: true
+  xy: 749, 118
+  size: 67, 64
+  orig: 69, 66
+  offset: 1, 1
+  index: -1
+ten
+  rotate: false
+  xy: 0, 6
+  size: 177, 124
+  orig: 179, 126
+  offset: 1, 1
+  index: -1
+than
+  rotate: false
+  xy: 341, 15
+  size: 136, 119
+  orig: 136, 119
+  offset: 0, 0
+  index: -1
+x
+  rotate: true
+  xy: 677, 79
+  size: 104, 70
+  orig: 106, 72
+  offset: 1, 1
+  index: -1

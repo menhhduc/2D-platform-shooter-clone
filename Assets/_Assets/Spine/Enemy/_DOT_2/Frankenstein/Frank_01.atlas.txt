@@ -1,0 +1,125 @@
+
+Frank_01.png
+size: 1640,384
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Frank_B_arm
+  rotate: false
+  xy: 1071, 5
+  size: 192, 180
+  orig: 192, 180
+  offset: 0, 0
+  index: -1
+Frank_B_chain
+  rotate: true
+  xy: 621, 4
+  size: 81, 136
+  orig: 81, 136
+  offset: 0, 0
+  index: -1
+Frank_B_foot
+  rotate: true
+  xy: 423, 14
+  size: 46, 38
+  orig: 46, 38
+  offset: 0, 0
+  index: -1
+Frank_B_hand
+  rotate: true
+  xy: 423, 62
+  size: 320, 196
+  orig: 320, 196
+  offset: 0, 0
+  index: -1
+Frank_B_hand2
+  rotate: true
+  xy: 882, 4
+  size: 92, 150
+  orig: 92, 150
+  offset: 0, 0
+  index: -1
+Frank_B_leg
+  rotate: false
+  xy: 1384, 50
+  size: 118, 136
+  orig: 118, 136
+  offset: 0, 0
+  index: -1
+Frank_B_leg2
+  rotate: true
+  xy: 1504, 2
+  size: 118, 113
+  orig: 118, 113
+  offset: 0, 0
+  index: -1
+Frank_F_Chain
+  rotate: false
+  xy: 1530, 260
+  size: 106, 122
+  orig: 106, 122
+  offset: 0, 0
+  index: -1
+Frank_F_arm
+  rotate: false
+  xy: 1071, 187
+  size: 163, 195
+  orig: 163, 195
+  offset: 0, 0
+  index: -1
+Frank_F_arm2
+  rotate: true
+  xy: 1236, 188
+  size: 194, 171
+  orig: 194, 171
+  offset: 0, 0
+  index: -1
+Frank_F_foot
+  rotate: false
+  xy: 463, 22
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1
+Frank_F_hand
+  rotate: true
+  xy: 882, 98
+  size: 284, 187
+  orig: 284, 187
+  offset: 0, 0
+  index: -1
+Frank_F_leg
+  rotate: false
+  xy: 1409, 247
+  size: 119, 135
+  orig: 119, 135
+  offset: 0, 0
+  index: -1
+Frank_F_leg2
+  rotate: false
+  xy: 1504, 122
+  size: 112, 123
+  orig: 112, 123
+  offset: 0, 0
+  index: -1
+Frank_body
+  rotate: true
+  xy: 2, 14
+  size: 368, 419
+  orig: 368, 419
+  offset: 0, 0
+  index: -1
+Frank_body2
+  rotate: false
+  xy: 1265, 44
+  size: 117, 142
+  orig: 117, 142
+  offset: 0, 0
+  index: -1
+Frank_head
+  rotate: true
+  xy: 621, 87
+  size: 295, 259
+  orig: 295, 259
+  offset: 0, 0
+  index: -1

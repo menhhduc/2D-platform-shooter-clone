@@ -1,0 +1,97 @@
+
+Sword_Bone_01.png
+size: 456,564
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SBone_B_arm
+  rotate: false
+  xy: 335, 433
+  size: 115, 129
+  orig: 115, 129
+  offset: 0, 0
+  index: -1
+SBone_B_forearm
+  rotate: false
+  xy: 335, 253
+  size: 115, 81
+  orig: 115, 81
+  offset: 0, 0
+  index: -1
+SBone_B_hand
+  rotate: true
+  xy: 335, 336
+  size: 95, 111
+  orig: 95, 111
+  offset: 0, 0
+  index: -1
+SBone_B_hand2
+  rotate: false
+  xy: 370, 91
+  size: 57, 75
+  orig: 57, 75
+  offset: 0, 0
+  index: -1
+SBone_B_leg
+  rotate: false
+  xy: 334, 168
+  size: 83, 83
+  orig: 83, 83
+  offset: 0, 0
+  index: -1
+SBone_B_leg2
+  rotate: false
+  xy: 381, 19
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+SBone_Body
+  rotate: true
+  xy: 175, 158
+  size: 165, 157
+  orig: 165, 157
+  offset: 0, 0
+  index: -1
+SBone_Body2
+  rotate: false
+  xy: 175, 68
+  size: 128, 88
+  orig: 128, 88
+  offset: 0, 0
+  index: -1
+SBone_F_leg
+  rotate: false
+  xy: 305, 69
+  size: 63, 87
+  orig: 63, 87
+  offset: 0, 0
+  index: -1
+SBone_F_leg2
+  rotate: false
+  xy: 305, 2
+  size: 74, 65
+  orig: 74, 65
+  offset: 0, 0
+  index: -1
+SBone_Head
+  rotate: false
+  xy: 2, 56
+  size: 171, 178
+  orig: 171, 178
+  offset: 0, 0
+  index: -1
+SBone_SW
+  rotate: false
+  xy: 2, 236
+  size: 148, 326
+  orig: 148, 326
+  offset: 0, 0
+  index: -1
+SBone_Shield
+  rotate: false
+  xy: 152, 325
+  size: 181, 237
+  orig: 181, 237
+  offset: 0, 0
+  index: -1

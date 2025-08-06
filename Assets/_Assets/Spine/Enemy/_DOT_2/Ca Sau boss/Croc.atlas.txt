@@ -1,0 +1,237 @@
+
+Croc.png
+size: 492,1032
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_hand_1
+  rotate: false
+  xy: 177, 275
+  size: 73, 71
+  orig: 75, 73
+  offset: 1, 1
+  index: -1
+B_hand_2a
+  rotate: false
+  xy: 84, 159
+  size: 90, 107
+  orig: 92, 109
+  offset: 1, 1
+  index: -1
+B_hand_2b
+  rotate: false
+  xy: 0, 157
+  size: 82, 109
+  orig: 84, 111
+  offset: 1, 1
+  index: -1
+B_hand_3
+  rotate: false
+  xy: 0, 791
+  size: 487, 241
+  orig: 489, 243
+  offset: 1, 1
+  index: -1
+B_leg_1
+  rotate: true
+  xy: 178, 385
+  size: 74, 75
+  orig: 76, 77
+  offset: 1, 1
+  index: -1
+B_leg_2
+  rotate: false
+  xy: 84, 49
+  size: 88, 108
+  orig: 90, 110
+  offset: 1, 1
+  index: -1
+Body
+  rotate: false
+  xy: 261, 424
+  size: 214, 259
+  orig: 214, 259
+  offset: 0, 0
+  index: -1
+Body2
+  rotate: false
+  xy: 0, 268
+  size: 175, 131
+  orig: 178, 133
+  offset: 1, 1
+  index: -1
+Body3
+  rotate: false
+  xy: 261, 685
+  size: 224, 104
+  orig: 224, 104
+  offset: 0, 0
+  index: -1
+Eye
+  rotate: true
+  xy: 59, 126
+  size: 29, 20
+  orig: 31, 22
+  offset: 1, 1
+  index: -1
+Eye_2
+  rotate: false
+  xy: 477, 675
+  size: 8, 8
+  orig: 10, 10
+  offset: 1, 1
+  index: -1
+F_arm
+  rotate: true
+  xy: 255, 269
+  size: 153, 168
+  orig: 153, 168
+  offset: 0, 0
+  index: -1
+F_finger_1
+  rotate: true
+  xy: 423, 131
+  size: 36, 53
+  orig: 36, 53
+  offset: 0, 0
+  index: -1
+F_finger_2
+  rotate: true
+  xy: 231, 5
+  size: 46, 54
+  orig: 46, 54
+  offset: 0, 0
+  index: -1
+F_finger_3
+  rotate: true
+  xy: 170, 0
+  size: 47, 59
+  orig: 47, 59
+  offset: 0, 0
+  index: -1
+F_leg_1
+  rotate: false
+  xy: 424, 169
+  size: 56, 95
+  orig: 58, 97
+  offset: 1, 1
+  index: -1
+F_leg_2
+  rotate: true
+  xy: 329, 183
+  size: 84, 93
+  orig: 84, 93
+  offset: 0, 0
+  index: -1
+F_leg_3
+  rotate: false
+  xy: 177, 348
+  size: 74, 35
+  orig: 76, 37
+  offset: 1, 1
+  index: -1
+Flash
+  rotate: false
+  xy: 177, 157
+  size: 64, 116
+  orig: 64, 128
+  offset: 0, 6
+  index: -1
+M_1
+  rotate: true
+  xy: 425, 266
+  size: 156, 65
+  orig: 158, 71
+  offset: 1, 1
+  index: -1
+M_2
+  rotate: true
+  xy: 0, 10
+  size: 145, 57
+  orig: 147, 59
+  offset: 1, 1
+  index: -1
+SmokeTrail-000
+  rotate: true
+  xy: 243, 157
+  size: 110, 42
+  orig: 112, 44
+  offset: 1, 1
+  index: -1
+SmokeTrail-001
+  rotate: true
+  xy: 380, 73
+  size: 108, 41
+  orig: 110, 43
+  offset: 1, 1
+  index: -1
+SmokeTrail-002
+  rotate: true
+  xy: 174, 49
+  size: 106, 39
+  orig: 108, 41
+  offset: 1, 1
+  index: -1
+SmokeTrail-003
+  rotate: true
+  xy: 287, 157
+  size: 107, 40
+  orig: 109, 42
+  offset: 1, 1
+  index: -1
+SmokeTrail-004
+  rotate: true
+  xy: 336, 56
+  size: 111, 42
+  orig: 113, 44
+  offset: 1, 1
+  index: -1
+SmokeTrail-005
+  rotate: false
+  xy: 287, 8
+  size: 114, 43
+  orig: 116, 45
+  offset: 1, 1
+  index: -1
+die
+  rotate: true
+  xy: 0, 535
+  size: 254, 259
+  orig: 282, 287
+  offset: 14, 14
+  index: -1
+eye_glow
+  rotate: false
+  xy: 178, 461
+  size: 79, 72
+  orig: 85, 76
+  offset: 3, 2
+  index: -1
+head
+  rotate: false
+  xy: 0, 401
+  size: 176, 132
+  orig: 178, 134
+  offset: 1, 1
+  index: -1
+shoulder
+  rotate: false
+  xy: 215, 53
+  size: 119, 102
+  orig: 121, 104
+  offset: 1, 1
+  index: -1
+teeth
+  rotate: true
+  xy: 423, 28
+  size: 101, 43
+  orig: 103, 45
+  offset: 1, 1
+  index: -1
+tube
+  rotate: false
+  xy: 59, 0
+  size: 109, 47
+  orig: 111, 49
+  offset: 1, 1
+  index: -1

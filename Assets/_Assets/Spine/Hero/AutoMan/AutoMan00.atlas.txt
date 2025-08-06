@@ -1,0 +1,237 @@
+
+AutoMan00.png
+size: 864,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B-eye
+  rotate: false
+  xy: 429, 30
+  size: 15, 16
+  orig: 15, 16
+  offset: 0, 0
+  index: -1
+B-eye2
+  rotate: false
+  xy: 0, 0
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+B-eyeB
+  rotate: false
+  xy: 611, 35
+  size: 15, 16
+  orig: 15, 16
+  offset: 0, 0
+  index: -1
+B_Arm
+  rotate: false
+  xy: 561, 53
+  size: 59, 91
+  orig: 59, 91
+  offset: 0, 0
+  index: -1
+B_Foot
+  rotate: false
+  xy: 317, 2
+  size: 59, 24
+  orig: 59, 24
+  offset: 0, 0
+  index: -1
+B_Forearm
+  rotate: true
+  xy: 206, 24
+  size: 120, 66
+  orig: 120, 66
+  offset: 0, 0
+  index: -1
+B_Hand_2H
+  rotate: true
+  xy: 480, 1
+  size: 49, 32
+  orig: 49, 32
+  offset: 0, 0
+  index: -1
+B_Hand_3H
+  rotate: false
+  xy: 276, 1
+  size: 39, 25
+  orig: 39, 25
+  offset: 0, 0
+  index: -1
+B_Shin
+  rotate: true
+  xy: 715, 6
+  size: 52, 80
+  orig: 52, 80
+  offset: 0, 0
+  index: -1
+B_Thigh2
+  rotate: false
+  xy: 439, 52
+  size: 59, 92
+  orig: 59, 92
+  offset: 0, 0
+  index: -1
+B_eb
+  rotate: false
+  xy: 407, 29
+  size: 20, 17
+  orig: 20, 17
+  offset: 0, 0
+  index: -1
+F_Arm
+  rotate: false
+  xy: 373, 48
+  size: 64, 96
+  orig: 64, 96
+  offset: 0, 0
+  index: -1
+F_Foot
+  rotate: false
+  xy: 378, 2
+  size: 55, 24
+  orig: 55, 24
+  offset: 0, 0
+  index: -1
+F_Forearm
+  rotate: true
+  xy: 125, 10
+  size: 134, 79
+  orig: 134, 79
+  offset: 0, 0
+  index: -1
+F_Shin
+  rotate: true
+  xy: 686, 60
+  size: 84, 69
+  orig: 84, 69
+  offset: 0, 0
+  index: -1
+F_Shin2
+  rotate: false
+  xy: 757, 64
+  size: 52, 80
+  orig: 52, 80
+  offset: 0, 0
+  index: -1
+F_Shin2b
+  rotate: false
+  xy: 811, 64
+  size: 52, 80
+  orig: 52, 80
+  offset: 0, 0
+  index: -1
+F_Thigh
+  rotate: false
+  xy: 622, 58
+  size: 62, 86
+  orig: 62, 86
+  offset: 0, 0
+  index: -1
+F_Thigh2
+  rotate: false
+  xy: 500, 52
+  size: 59, 92
+  orig: 59, 92
+  offset: 0, 0
+  index: -1
+F_eb
+  rotate: false
+  xy: 238, 1
+  size: 36, 21
+  orig: 36, 21
+  offset: 0, 0
+  index: -1
+F_eye
+  rotate: true
+  xy: 435, 1
+  size: 27, 19
+  orig: 27, 19
+  offset: 0, 0
+  index: -1
+F_eye2
+  rotate: true
+  xy: 546, 0
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+F_eyeB
+  rotate: true
+  xy: 456, 1
+  size: 27, 19
+  orig: 27, 19
+  offset: 0, 0
+  index: -1
+Hair01
+  rotate: true
+  xy: 585, 16
+  size: 35, 24
+  orig: 35, 24
+  offset: 0, 0
+  index: -1
+Hair02
+  rotate: false
+  xy: 546, 11
+  size: 37, 39
+  orig: 37, 39
+  offset: 0, 0
+  index: -1
+Head
+  rotate: false
+  xy: 274, 28
+  size: 97, 116
+  orig: 97, 116
+  offset: 0, 0
+  index: -1
+HeadBand01
+  rotate: true
+  xy: 797, 0
+  size: 62, 63
+  orig: 62, 63
+  offset: 0, 0
+  index: -1
+HeadBand0102
+  rotate: false
+  xy: 514, 8
+  size: 30, 42
+  orig: 30, 42
+  offset: 0, 0
+  index: -1
+Mieng00
+  rotate: false
+  xy: 373, 28
+  size: 32, 18
+  orig: 32, 18
+  offset: 0, 0
+  index: -1
+Mieng01
+  rotate: false
+  xy: 446, 30
+  size: 32, 20
+  orig: 32, 20
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: true
+  xy: 206, 0
+  size: 22, 30
+  orig: 22, 30
+  offset: 0, 0
+  index: -1
+Under
+  rotate: false
+  xy: 628, 1
+  size: 85, 55
+  orig: 85, 55
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 0, 10
+  size: 123, 134
+  orig: 123, 134
+  offset: 0, 0
+  index: -1

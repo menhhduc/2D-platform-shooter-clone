@@ -1,0 +1,257 @@
+
+SpiderMother.png
+size: 1996,1936
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_leg1-1
+  rotate: true
+  xy: 1202, 1789
+  size: 147, 429
+  orig: 151, 433
+  offset: 2, 2
+  index: -1
+B_leg1-1_lvl2
+  rotate: true
+  xy: 280, 1644
+  size: 147, 428
+  orig: 151, 433
+  offset: 2, 2
+  index: -1
+B_leg1-1_lvl3
+  rotate: true
+  xy: 710, 1644
+  size: 147, 428
+  orig: 151, 433
+  offset: 2, 2
+  index: -1
+Eyes
+  rotate: true
+  xy: 1806, 1658
+  size: 278, 165
+  orig: 283, 170
+  offset: 3, 3
+  index: -1
+Eyes_lvl2
+  rotate: false
+  xy: 0, 1655
+  size: 278, 165
+  orig: 283, 170
+  offset: 3, 3
+  index: -1
+Eyes_lvl3
+  rotate: false
+  xy: 1140, 1622
+  size: 278, 165
+  orig: 283, 170
+  offset: 3, 3
+  index: -1
+F_leg1-1
+  rotate: true
+  xy: 0, 1473
+  size: 169, 493
+  orig: 173, 497
+  offset: 3, 0
+  index: -1
+F_leg1-1_lvl2
+  rotate: true
+  xy: 495, 1473
+  size: 169, 493
+  orig: 173, 497
+  offset: 3, 0
+  index: -1
+F_leg1-1_lvl3
+  rotate: true
+  xy: 0, 1302
+  size: 169, 493
+  orig: 173, 497
+  offset: 3, 0
+  index: -1
+Gun
+  rotate: true
+  xy: 0, 544
+  size: 396, 453
+  orig: 396, 453
+  offset: 0, 0
+  index: -1
+Gun_02
+  rotate: true
+  xy: 1205, 1006
+  size: 315, 360
+  orig: 315, 360
+  offset: 0, 0
+  index: -1
+Gun_b
+  rotate: true
+  xy: 1278, 1323
+  size: 236, 319
+  orig: 236, 319
+  offset: 0, 0
+  index: -1
+Head
+  rotate: false
+  xy: 1567, 813
+  size: 385, 384
+  orig: 389, 388
+  offset: 2, 2
+  index: -1
+Head_back
+  rotate: false
+  xy: 495, 1230
+  size: 353, 241
+  orig: 353, 241
+  offset: 0, 0
+  index: -1
+Head_back_lvl2
+  rotate: false
+  xy: 1599, 1199
+  size: 353, 241
+  orig: 353, 241
+  offset: 0, 0
+  index: -1
+Head_back_lvl3
+  rotate: false
+  xy: 850, 1163
+  size: 353, 241
+  orig: 353, 241
+  offset: 0, 0
+  index: -1
+Head_lvl2
+  rotate: false
+  xy: 492, 777
+  size: 385, 384
+  orig: 389, 388
+  offset: 2, 2
+  index: -1
+Head_lvl3
+  rotate: false
+  xy: 879, 620
+  size: 385, 384
+  orig: 389, 388
+  offset: 2, 2
+  index: -1
+Light
+  rotate: false
+  xy: 0, 1822
+  size: 122, 114
+  orig: 165, 125
+  offset: 29, 11
+  index: -1
+Light1
+  rotate: true
+  xy: 372, 1794
+  size: 142, 144
+  orig: 149, 152
+  offset: 4, 4
+  index: -1
+Light2
+  rotate: true
+  xy: 1633, 1777
+  size: 159, 171
+  orig: 167, 179
+  offset: 4, 4
+  index: -1
+Light_lvl2
+  rotate: false
+  xy: 124, 1822
+  size: 122, 114
+  orig: 165, 125
+  offset: 29, 11
+  index: -1
+Light_lvl3
+  rotate: false
+  xy: 248, 1822
+  size: 122, 114
+  orig: 165, 125
+  offset: 29, 11
+  index: -1
+Shield
+  rotate: true
+  xy: 455, 0
+  size: 618, 694
+  orig: 622, 699
+  offset: 4, 2
+  index: -1
+Shield_d
+  rotate: false
+  xy: 0, 942
+  size: 490, 358
+  orig: 490, 358
+  offset: 0, 0
+  index: -1
+Tooth_b1
+  rotate: true
+  xy: 1420, 1561
+  size: 214, 286
+  orig: 214, 286
+  offset: 0, 0
+  index: -1
+Tooth_b1_lvl2
+  rotate: true
+  xy: 1708, 1442
+  size: 214, 286
+  orig: 214, 286
+  offset: 0, 0
+  index: -1
+Tooth_b1_lvl3
+  rotate: true
+  xy: 990, 1406
+  size: 214, 286
+  orig: 214, 286
+  offset: 0, 0
+  index: -1
+Tooth_b2
+  rotate: true
+  xy: 518, 1793
+  size: 143, 226
+  orig: 143, 226
+  offset: 0, 0
+  index: -1
+Tooth_b2_lvl2
+  rotate: true
+  xy: 746, 1793
+  size: 143, 226
+  orig: 143, 226
+  offset: 0, 0
+  index: -1
+Tooth_b2_lvl3
+  rotate: true
+  xy: 974, 1793
+  size: 143, 226
+  orig: 143, 226
+  offset: 0, 0
+  index: -1
+Under
+  rotate: false
+  xy: 1266, 422
+  size: 529, 389
+  orig: 529, 389
+  offset: 0, 0
+  index: -1
+
+SpiderMother2.png
+size: 1996,788
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Back
+  rotate: true
+  xy: 0, 0
+  size: 786, 663
+  orig: 786, 663
+  offset: 0, 0
+  index: -1
+Back _lvl2
+  rotate: true
+  xy: 665, 0
+  size: 786, 663
+  orig: 786, 663
+  offset: 0, 0
+  index: -1
+Back _lvl3
+  rotate: true
+  xy: 1330, 0
+  size: 786, 663
+  orig: 786, 663
+  offset: 0, 0
+  index: -1

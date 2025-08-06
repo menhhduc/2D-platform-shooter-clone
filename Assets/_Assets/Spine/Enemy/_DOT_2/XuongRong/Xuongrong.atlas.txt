@@ -1,0 +1,125 @@
+
+Xuongrong.png
+size: 664,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dat
+  rotate: true
+  xy: 325, 12
+  size: 258, 57
+  orig: 261, 59
+  offset: 1, 1
+  index: -1
+gai1
+  rotate: true
+  xy: 491, 45
+  size: 65, 45
+  orig: 67, 47
+  offset: 1, 1
+  index: -1
+gai2
+  rotate: true
+  xy: 477, 8
+  size: 35, 42
+  orig: 37, 44
+  offset: 1, 1
+  index: -1
+gai3
+  rotate: false
+  xy: 565, 2
+  size: 50, 50
+  orig: 52, 52
+  offset: 1, 1
+  index: -1
+gai4
+  rotate: true
+  xy: 538, 54
+  size: 56, 54
+  orig: 58, 56
+  offset: 1, 1
+  index: -1
+gai5
+  rotate: false
+  xy: 437, 45
+  size: 52, 65
+  orig: 54, 67
+  offset: 1, 1
+  index: -1
+gai6
+  rotate: true
+  xy: 617, 12
+  size: 49, 44
+  orig: 51, 46
+  offset: 1, 1
+  index: -1
+gai7
+  rotate: false
+  xy: 594, 63
+  size: 49, 49
+  orig: 51, 51
+  offset: 1, 1
+  index: -1
+gai8
+  rotate: false
+  xy: 521, 8
+  size: 42, 35
+  orig: 44, 37
+  offset: 1, 1
+  index: -1
+gai9
+  rotate: false
+  xy: 437, 5
+  size: 38, 38
+  orig: 40, 40
+  offset: 1, 1
+  index: -1
+mat1
+  rotate: true
+  xy: 384, 40
+  size: 70, 51
+  orig: 70, 51
+  offset: 0, 0
+  index: -1
+mat11
+  rotate: true
+  xy: 325, 2
+  size: 8, 7
+  orig: 10, 9
+  offset: 1, 1
+  index: -1
+mat2
+  rotate: false
+  xy: 384, 2
+  size: 51, 36
+  orig: 51, 36
+  offset: 0, 0
+  index: -1
+mat22
+  rotate: false
+  xy: 334, 4
+  size: 6, 6
+  orig: 8, 8
+  offset: 1, 1
+  index: -1
+tay1
+  rotate: false
+  xy: 384, 112
+  size: 154, 158
+  orig: 154, 158
+  offset: 0, 0
+  index: -1
+tay2
+  rotate: false
+  xy: 540, 114
+  size: 113, 156
+  orig: 113, 156
+  offset: 0, 0
+  index: -1
+than
+  rotate: false
+  xy: 2, 7
+  size: 321, 263
+  orig: 321, 263
+  offset: 0, 0
+  index: -1

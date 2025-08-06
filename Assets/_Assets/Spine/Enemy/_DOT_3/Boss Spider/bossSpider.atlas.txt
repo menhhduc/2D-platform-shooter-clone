@@ -1,0 +1,146 @@
+
+bossSpider.png
+size: 1968,1660
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B-leg-1a
+  rotate: false
+  xy: 1601, 1141
+  size: 338, 519
+  orig: 342, 523
+  offset: 2, 2
+  index: -1
+B-leg-1b
+  rotate: true
+  xy: 1661, 38
+  size: 218, 238
+  orig: 222, 243
+  offset: 2, 3
+  index: -1
+B-leg-2a
+  rotate: false
+  xy: 553, 156
+  size: 317, 610
+  orig: 321, 614
+  offset: 2, 2
+  index: -1
+B-leg-3a
+  rotate: false
+  xy: 553, 156
+  size: 317, 610
+  orig: 321, 614
+  offset: 2, 2
+  index: -1
+Body
+  rotate: false
+  xy: 955, 1097
+  size: 644, 563
+  orig: 648, 567
+  offset: 2, 2
+  index: -1
+Body2
+  rotate: false
+  xy: 0, 768
+  size: 953, 892
+  orig: 958, 896
+  offset: 2, 2
+  index: -1
+F-leg-1a
+  rotate: false
+  xy: 872, 247
+  size: 338, 519
+  orig: 342, 523
+  offset: 2, 2
+  index: -1
+F-leg-1b
+  rotate: false
+  xy: 1567, 805
+  size: 259, 207
+  orig: 263, 211
+  offset: 2, 2
+  index: -1
+F-leg-2a
+  rotate: true
+  xy: 955, 778
+  size: 317, 610
+  orig: 321, 614
+  offset: 2, 2
+  index: -1
+F-leg-3a
+  rotate: true
+  xy: 955, 778
+  size: 317, 610
+  orig: 321, 614
+  offset: 2, 2
+  index: -1
+F-leg-2b
+  rotate: true
+  xy: 553, 0
+  size: 154, 410
+  orig: 158, 414
+  offset: 2, 2
+  index: -1
+F-leg-2c
+  rotate: false
+  xy: 965, 20
+  size: 241, 225
+  orig: 245, 229
+  offset: 2, 2
+  index: -1
+F-leg-3b
+  rotate: false
+  xy: 1500, 363
+  size: 153, 413
+  orig: 158, 417
+  offset: 3, 2
+  index: -1
+F-leg-3c
+  rotate: false
+  xy: 1661, 258
+  size: 239, 225
+  orig: 243, 230
+  offset: 2, 3
+  index: -1
+G1
+  rotate: true
+  xy: 1212, 361
+  size: 415, 286
+  orig: 415, 286
+  offset: 0, 0
+  index: -1
+G2
+  rotate: false
+  xy: 1212, 18
+  size: 320, 341
+  orig: 320, 341
+  offset: 0, 0
+  index: -1
+G3
+  rotate: true
+  xy: 1655, 485
+  size: 318, 312
+  orig: 318, 312
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 0, 63
+  size: 551, 703
+  orig: 555, 707
+  offset: 2, 2
+  index: -1
+mouth1
+  rotate: true
+  xy: 1534, 26
+  size: 335, 125
+  orig: 335, 125
+  offset: 0, 0
+  index: -1
+mouth2
+  rotate: false
+  xy: 1601, 1014
+  size: 335, 125
+  orig: 335, 125
+  offset: 0, 0
+  index: -1

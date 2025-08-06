@@ -1,0 +1,97 @@
+
+Magic_Bone_01.png
+size: 424,828
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Mbone_B_arm
+  rotate: true
+  xy: 248, 87
+  size: 100, 166
+  orig: 100, 166
+  offset: 0, 0
+  index: -1
+Mbone_B_hand
+  rotate: true
+  xy: 116, 26
+  size: 95, 111
+  orig: 95, 111
+  offset: 0, 0
+  index: -1
+Mbone_B_hand2
+  rotate: false
+  xy: 189, 132
+  size: 57, 75
+  orig: 57, 75
+  offset: 0, 0
+  index: -1
+Mbone_Beard01
+  rotate: false
+  xy: 267, 567
+  size: 150, 91
+  orig: 150, 91
+  offset: 0, 0
+  index: -1
+Mbone_Beard02
+  rotate: false
+  xy: 267, 358
+  size: 139, 207
+  orig: 139, 207
+  offset: 0, 0
+  index: -1
+Mbone_F_arm
+  rotate: true
+  xy: 2, 320
+  size: 105, 244
+  orig: 105, 244
+  offset: 0, 0
+  index: -1
+Mbone_F_hand
+  rotate: false
+  xy: 2, 25
+  size: 112, 96
+  orig: 112, 96
+  offset: 0, 0
+  index: -1
+Mbone_F_shoulder
+  rotate: false
+  xy: 2, 209
+  size: 238, 109
+  orig: 238, 109
+  offset: 0, 0
+  index: -1
+Mbone_body
+  rotate: true
+  xy: 2, 427
+  size: 231, 263
+  orig: 231, 263
+  offset: 0, 0
+  index: -1
+Mbone_cown
+  rotate: false
+  xy: 2, 123
+  size: 185, 84
+  orig: 185, 84
+  offset: 0, 0
+  index: -1
+Mbone_head
+  rotate: true
+  xy: 248, 189
+  size: 167, 173
+  orig: 167, 173
+  offset: 0, 0
+  index: -1
+Mbone_shoulder
+  rotate: false
+  xy: 229, 2
+  size: 96, 83
+  orig: 96, 83
+  offset: 0, 0
+  index: -1
+Mbone_staff
+  rotate: true
+  xy: 2, 660
+  size: 164, 410
+  orig: 164, 410
+  offset: 0, 0
+  index: -1

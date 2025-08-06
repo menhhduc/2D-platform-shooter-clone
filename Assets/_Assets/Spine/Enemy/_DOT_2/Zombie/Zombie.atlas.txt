@@ -1,0 +1,97 @@
+
+Zombie.png
+size: 964,556
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chan1
+  rotate: false
+  xy: 730, 6
+  size: 65, 56
+  orig: 65, 56
+  offset: 0, 0
+  index: -1
+chan2
+  rotate: false
+  xy: 835, 28
+  size: 70, 69
+  orig: 70, 69
+  offset: 0, 0
+  index: -1
+dat
+  rotate: false
+  xy: 222, 110
+  size: 259, 57
+  orig: 261, 59
+  offset: 1, 1
+  index: -1
+dau
+  rotate: false
+  xy: 483, 15
+  size: 174, 152
+  orig: 176, 154
+  offset: 1, 1
+  index: -1
+hom1
+  rotate: false
+  xy: 719, 174
+  size: 243, 380
+  orig: 245, 382
+  offset: 1, 1
+  index: -1
+hom2
+  rotate: false
+  xy: 384, 169
+  size: 333, 385
+  orig: 335, 387
+  offset: 1, 1
+  index: -1
+mieng
+  rotate: false
+  xy: 730, 64
+  size: 103, 108
+  orig: 103, 108
+  offset: 0, 0
+  index: -1
+nap
+  rotate: false
+  xy: 2, 169
+  size: 380, 385
+  orig: 382, 387
+  offset: 1, 1
+  index: -1
+tay11
+  rotate: false
+  xy: 659, 11
+  size: 69, 156
+  orig: 69, 156
+  offset: 0, 0
+  index: -1
+tay12
+  rotate: false
+  xy: 835, 99
+  size: 95, 73
+  orig: 100, 75
+  offset: 4, 1
+  index: -1
+tay21
+  rotate: true
+  xy: 347, 3
+  size: 105, 114
+  orig: 105, 114
+  offset: 0, 0
+  index: -1
+tay22
+  rotate: false
+  xy: 222, 2
+  size: 123, 106
+  orig: 125, 108
+  offset: 1, 1
+  index: -1
+th
+  rotate: true
+  xy: 2, 36
+  size: 131, 218
+  orig: 131, 218
+  offset: 0, 0
+  index: -1

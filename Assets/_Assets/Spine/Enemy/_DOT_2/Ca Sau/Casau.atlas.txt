@@ -1,0 +1,153 @@
+
+Casau.png
+size: 696,1016
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chan1
+  rotate: true
+  xy: 516, 887
+  size: 127, 107
+  orig: 127, 107
+  offset: 0, 0
+  index: -1
+chan1-lv2
+  rotate: true
+  xy: 516, 758
+  size: 127, 107
+  orig: 127, 107
+  offset: 0, 0
+  index: -1
+chan1-lv3
+  rotate: true
+  xy: 516, 629
+  size: 127, 107
+  orig: 127, 107
+  offset: 0, 0
+  index: -1
+chan2
+  rotate: true
+  xy: 2, 47
+  size: 97, 100
+  orig: 97, 100
+  offset: 0, 0
+  index: -1
+chan2-lv2
+  rotate: true
+  xy: 104, 47
+  size: 97, 100
+  orig: 97, 100
+  offset: 0, 0
+  index: -1
+chan2-lv3
+  rotate: true
+  xy: 206, 47
+  size: 97, 100
+  orig: 97, 100
+  offset: 0, 0
+  index: -1
+chan3
+  rotate: false
+  xy: 625, 942
+  size: 69, 72
+  orig: 69, 72
+  offset: 0, 0
+  index: -1
+chan3-lv2
+  rotate: false
+  xy: 625, 868
+  size: 69, 72
+  orig: 69, 72
+  offset: 0, 0
+  index: -1
+chan4
+  rotate: true
+  xy: 615, 297
+  size: 105, 77
+  orig: 105, 77
+  offset: 0, 0
+  index: -1
+chan4-lv2
+  rotate: true
+  xy: 615, 190
+  size: 105, 77
+  orig: 105, 77
+  offset: 0, 0
+  index: -1
+dau
+  rotate: true
+  xy: 516, 403
+  size: 224, 88
+  orig: 226, 90
+  offset: 1, 1
+  index: -1
+dau-lv2
+  rotate: true
+  xy: 606, 404
+  size: 223, 87
+  orig: 226, 90
+  offset: 1, 2
+  index: -1
+dau-lv3
+  rotate: false
+  xy: 308, 57
+  size: 223, 87
+  orig: 226, 90
+  offset: 1, 2
+  index: -1
+ham
+  rotate: true
+  xy: 625, 679
+  size: 187, 67
+  orig: 190, 69
+  offset: 1, 1
+  index: -1
+ham-lv2
+  rotate: true
+  xy: 615, 2
+  size: 186, 66
+  orig: 190, 69
+  offset: 2, 1
+  index: -1
+mat
+  rotate: false
+  xy: 625, 635
+  size: 43, 42
+  orig: 44, 42
+  offset: 0, 0
+  index: -1
+mat-lv2
+  rotate: true
+  xy: 533, 101
+  size: 43, 41
+  orig: 44, 42
+  offset: 1, 0
+  index: -1
+mat-lv3
+  rotate: true
+  xy: 533, 56
+  size: 43, 41
+  orig: 44, 42
+  offset: 1, 0
+  index: -1
+than
+  rotate: true
+  xy: 2, 403
+  size: 611, 255
+  orig: 611, 255
+  offset: 0, 0
+  index: -1
+than-lv2
+  rotate: false
+  xy: 2, 146
+  size: 611, 255
+  orig: 611, 255
+  offset: 0, 0
+  index: -1
+than-lv3
+  rotate: true
+  xy: 259, 403
+  size: 611, 255
+  orig: 611, 255
+  offset: 0, 0
+  index: -1

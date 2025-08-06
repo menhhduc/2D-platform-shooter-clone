@@ -1,0 +1,83 @@
+
+sau.png
+size: 1672,336
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dat
+  rotate: true
+  xy: 1558, 51
+  size: 282, 59
+  orig: 284, 61
+  offset: 1, 1
+  index: -1
+dau
+  rotate: false
+  xy: 779, 0
+  size: 203, 183
+  orig: 203, 183
+  offset: 0, 0
+  index: -1
+dau-lv2
+  rotate: false
+  xy: 984, 0
+  size: 203, 183
+  orig: 203, 183
+  offset: 0, 0
+  index: -1
+dau-lv3
+  rotate: false
+  xy: 1189, 0
+  size: 203, 183
+  orig: 203, 183
+  offset: 0, 0
+  index: -1
+ham
+  rotate: true
+  xy: 1394, 20
+  size: 163, 120
+  orig: 165, 122
+  offset: 1, 1
+  index: -1
+than2
+  rotate: true
+  xy: 0, 185
+  size: 148, 777
+  orig: 148, 777
+  offset: 0, 0
+  index: -1
+than2.1
+  rotate: true
+  xy: 0, 35
+  size: 148, 777
+  orig: 148, 777
+  offset: 0, 0
+  index: -1
+than2.2
+  rotate: true
+  xy: 779, 185
+  size: 148, 777
+  orig: 148, 777
+  offset: 0, 0
+  index: -1
+x
+  rotate: true
+  xy: 1619, 262
+  size: 71, 52
+  orig: 73, 54
+  offset: 1, 1
+  index: -1
+x-lv2
+  rotate: true
+  xy: 1619, 189
+  size: 71, 52
+  orig: 73, 54
+  offset: 1, 2
+  index: -1
+x-lv3
+  rotate: true
+  xy: 1619, 116
+  size: 71, 52
+  orig: 73, 54
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,146 @@
+
+Boss_Bat_metal.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_ear
+  rotate: false
+  xy: 448, 0
+  size: 59, 137
+  orig: 59, 145
+  offset: 0, 8
+  index: -1
+B_leg1
+  rotate: false
+  xy: 933, 85
+  size: 92, 115
+  orig: 92, 115
+  offset: 0, 0
+  index: -1
+B_leg2
+  rotate: true
+  xy: 205, 11
+  size: 66, 90
+  orig: 70, 94
+  offset: 2, 2
+  index: -1
+B_w1
+  rotate: false
+  xy: 0, 261
+  size: 525, 264
+  orig: 525, 300
+  offset: 0, 36
+  index: -1
+B_w2
+  rotate: true
+  xy: 1399, 714
+  size: 310, 478
+  orig: 310, 478
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 1399, 445
+  size: 419, 267
+  orig: 422, 267
+  offset: 3, 0
+  index: -1
+F_ear
+  rotate: false
+  xy: 933, 460
+  size: 138, 158
+  orig: 138, 158
+  offset: 0, 0
+  index: -1
+F_leg1
+  rotate: false
+  xy: 933, 324
+  size: 116, 134
+  orig: 116, 134
+  offset: 0, 0
+  index: -1
+F_leg2
+  rotate: false
+  xy: 448, 139
+  size: 77, 120
+  orig: 77, 123
+  offset: 0, 0
+  index: -1
+F_w_1
+  rotate: false
+  xy: 527, 620
+  size: 579, 404
+  orig: 579, 404
+  offset: 0, 0
+  index: -1
+F_w_2b
+  rotate: true
+  xy: 1425, 116
+  size: 327, 337
+  orig: 327, 337
+  offset: 0, 0
+  index: -1
+F_w_2c
+  rotate: true
+  xy: 1108, 428
+  size: 596, 289
+  orig: 596, 289
+  offset: 0, 0
+  index: -1
+F_w_3
+  rotate: true
+  xy: 527, 39
+  size: 579, 404
+  orig: 579, 404
+  offset: 0, 0
+  index: -1
+F_w_4a
+  rotate: true
+  xy: 1051, 98
+  size: 328, 372
+  orig: 328, 372
+  offset: 0, 0
+  index: -1
+F_w_4b
+  rotate: true
+  xy: 0, 527
+  size: 497, 525
+  orig: 497, 542
+  offset: 0, 0
+  index: -1
+Tube
+  rotate: true
+  xy: 933, 202
+  size: 120, 94
+  orig: 131, 96
+  offset: 0, 2
+  index: -1
+armor
+  rotate: true
+  xy: 0, 58
+  size: 201, 203
+  orig: 226, 207
+  offset: 20, 2
+  index: -1
+eye1
+  rotate: false
+  xy: 297, 28
+  size: 49, 49
+  orig: 53, 53
+  offset: 2, 2
+  index: -1
+eye2
+  rotate: false
+  xy: 509, 106
+  size: 10, 31
+  orig: 14, 35
+  offset: 2, 2
+  index: -1
+head
+  rotate: true
+  xy: 205, 79
+  size: 180, 241
+  orig: 180, 241
+  offset: 0, 0
+  index: -1

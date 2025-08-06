@@ -1,0 +1,76 @@
+
+Golem_01.png
+size: 960,628
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Flash
+  rotate: false
+  xy: 746, 393
+  size: 128, 230
+  orig: 128, 256
+  offset: 0, 13
+  index: -1
+Golem_B_arm
+  rotate: true
+  xy: 448, 5
+  size: 160, 176
+  orig: 160, 176
+  offset: 0, 0
+  index: -1
+Golem_B_arm2
+  rotate: false
+  xy: 626, 2
+  size: 159, 163
+  orig: 159, 163
+  offset: 0, 0
+  index: -1
+Golem_B_hand
+  rotate: false
+  xy: 520, 167
+  size: 269, 222
+  orig: 269, 222
+  offset: 0, 0
+  index: -1
+Golem_B_leg
+  rotate: false
+  xy: 791, 35
+  size: 165, 168
+  orig: 165, 168
+  offset: 0, 0
+  index: -1
+Golem_F_Arm
+  rotate: true
+  xy: 2, 5
+  size: 198, 256
+  orig: 215, 256
+  offset: 17, 0
+  index: -1
+Golem_F_hand
+  rotate: false
+  xy: 520, 391
+  size: 224, 232
+  orig: 224, 232
+  offset: 0, 0
+  index: -1
+Golem_F_leg
+  rotate: false
+  xy: 791, 205
+  size: 166, 186
+  orig: 166, 186
+  offset: 0, 0
+  index: -1
+Golem_Stone
+  rotate: false
+  xy: 260, 18
+  size: 186, 185
+  orig: 186, 185
+  offset: 0, 0
+  index: -1
+Golem_body
+  rotate: true
+  xy: 2, 205
+  size: 418, 516
+  orig: 418, 516
+  offset: 0, 0
+  index: -1

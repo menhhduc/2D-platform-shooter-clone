@@ -1,0 +1,97 @@
+
+Fat_Bat_Boss.png
+size: 1904,1784
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B-eye
+  rotate: false
+  xy: 1797, 1524
+  size: 103, 93
+  orig: 107, 97
+  offset: 2, 2
+  index: -1
+B-eye2
+  rotate: false
+  xy: 1634, 266
+  size: 175, 173
+  orig: 176, 173
+  offset: 0, 0
+  index: -1
+B-tail
+  rotate: true
+  xy: 704, 2
+  size: 313, 447
+  orig: 313, 447
+  offset: 0, 0
+  index: -1
+B-wing-1
+  rotate: true
+  xy: 2, 317
+  size: 585, 1062
+  orig: 585, 1062
+  offset: 0, 0
+  index: -1
+F-eye
+  rotate: true
+  xy: 1797, 1619
+  size: 162, 103
+  orig: 166, 107
+  offset: 2, 2
+  index: -1
+F-eye2
+  rotate: true
+  xy: 1593, 947
+  size: 256, 235
+  orig: 256, 235
+  offset: 0, 0
+  index: -1
+F-tail-1
+  rotate: true
+  xy: 1219, 965
+  size: 238, 372
+  orig: 238, 372
+  offset: 0, 0
+  index: -1
+F-tail-2
+  rotate: true
+  xy: 744, 927
+  size: 276, 473
+  orig: 276, 473
+  offset: 0, 0
+  index: -1
+F-wing-1
+  rotate: true
+  xy: 1066, 441
+  size: 484, 814
+  orig: 484, 814
+  offset: 0, 0
+  index: -1
+F-wing-2
+  rotate: true
+  xy: 744, 1205
+  size: 576, 1051
+  orig: 576, 1051
+  offset: 0, 0
+  index: -1
+Front-eyes
+  rotate: false
+  xy: 2, 8
+  size: 700, 307
+  orig: 700, 307
+  offset: 0, 0
+  index: -1
+Head
+  rotate: true
+  xy: 2, 904
+  size: 877, 740
+  orig: 881, 744
+  offset: 2, 2
+  index: -1
+mouth
+  rotate: false
+  xy: 1153, 15
+  size: 479, 424
+  orig: 480, 424
+  offset: 0, 0
+  index: -1

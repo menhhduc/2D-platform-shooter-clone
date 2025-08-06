@@ -1,0 +1,167 @@
+
+Dayleo.png
+size: 1428,308
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dat
+  rotate: true
+  xy: 495, 48
+  size: 260, 57
+  orig: 263, 59
+  offset: 2, 1
+  index: -1
+dau
+  rotate: true
+  xy: 554, 121
+  size: 187, 88
+  orig: 189, 90
+  offset: 1, 1
+  index: -1
+dau-lv2
+  rotate: true
+  xy: 644, 121
+  size: 187, 88
+  orig: 189, 90
+  offset: 1, 1
+  index: -1
+dau-lv3
+  rotate: false
+  xy: 653, 31
+  size: 187, 88
+  orig: 189, 90
+  offset: 1, 1
+  index: -1
+day1
+  rotate: false
+  xy: 919, 4
+  size: 130, 137
+  orig: 130, 137
+  offset: 0, 0
+  index: -1
+day1-lv2
+  rotate: false
+  xy: 1051, 4
+  size: 130, 137
+  orig: 130, 137
+  offset: 0, 0
+  index: -1
+day1-lv3
+  rotate: false
+  xy: 1183, 6
+  size: 130, 137
+  orig: 130, 137
+  offset: 0, 0
+  index: -1
+day2
+  rotate: false
+  xy: 1062, 145
+  size: 68, 163
+  orig: 68, 163
+  offset: 0, 0
+  index: -1
+day2-lv2
+  rotate: false
+  xy: 1132, 145
+  size: 68, 163
+  orig: 68, 163
+  offset: 0, 0
+  index: -1
+day2-lv3
+  rotate: false
+  xy: 1202, 145
+  size: 68, 163
+  orig: 68, 163
+  offset: 0, 0
+  index: -1
+la1
+  rotate: true
+  xy: 1272, 222
+  size: 86, 132
+  orig: 86, 132
+  offset: 0, 0
+  index: -1
+la2
+  rotate: true
+  xy: 734, 135
+  size: 173, 77
+  orig: 173, 77
+  offset: 0, 0
+  index: -1
+la3
+  rotate: false
+  xy: 842, 0
+  size: 75, 141
+  orig: 75, 141
+  offset: 0, 0
+  index: -1
+la4
+  rotate: true
+  xy: 554, 11
+  size: 108, 97
+  orig: 108, 97
+  offset: 0, 0
+  index: -1
+mieng
+  rotate: true
+  xy: 813, 143
+  size: 165, 81
+  orig: 167, 83
+  offset: 1, 1
+  index: -1
+mieng-lv2
+  rotate: true
+  xy: 896, 143
+  size: 165, 81
+  orig: 167, 83
+  offset: 1, 1
+  index: -1
+mieng-lv3
+  rotate: true
+  xy: 979, 143
+  size: 165, 81
+  orig: 167, 83
+  offset: 1, 1
+  index: -1
+mieng2
+  rotate: false
+  xy: 1350, 144
+  size: 76, 76
+  orig: 77, 78
+  offset: 0, 1
+  index: -1
+mieng2-lv2
+  rotate: true
+  xy: 1272, 146
+  size: 74, 76
+  orig: 77, 78
+  offset: 1, 1
+  index: -1
+mieng2-lv3
+  rotate: true
+  xy: 1315, 68
+  size: 74, 76
+  orig: 77, 78
+  offset: 1, 1
+  index: -1
+than
+  rotate: false
+  xy: 0, 11
+  size: 163, 297
+  orig: 163, 297
+  offset: 0, 0
+  index: -1
+than-lv2
+  rotate: false
+  xy: 165, 11
+  size: 163, 297
+  orig: 163, 297
+  offset: 0, 0
+  index: -1
+than-lv3
+  rotate: false
+  xy: 330, 11
+  size: 163, 297
+  orig: 163, 297
+  offset: 0, 0
+  index: -1

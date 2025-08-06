@@ -1,0 +1,118 @@
+
+Hammo.png
+size: 1000,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+c1
+  rotate: true
+  xy: 624, 321
+  size: 69, 200
+  orig: 71, 202
+  offset: 1, 1
+  index: -1
+c2
+  rotate: true
+  xy: 740, 17
+  size: 70, 200
+  orig: 72, 202
+  offset: 1, 1
+  index: -1
+c3
+  rotate: true
+  xy: 616, 205
+  size: 114, 233
+  orig: 116, 235
+  offset: 1, 1
+  index: -1
+c4
+  rotate: true
+  xy: 479, 59
+  size: 118, 240
+  orig: 120, 242
+  offset: 1, 1
+  index: -1
+c5
+  rotate: true
+  xy: 251, 10
+  size: 148, 226
+  orig: 150, 228
+  offset: 1, 1
+  index: -1
+chan11
+  rotate: true
+  xy: 931, 228
+  size: 70, 67
+  orig: 72, 69
+  offset: 1, 1
+  index: -1
+chan12
+  rotate: true
+  xy: 721, 89
+  size: 114, 233
+  orig: 116, 235
+  offset: 1, 1
+  index: -1
+chan21
+  rotate: false
+  xy: 851, 216
+  size: 78, 82
+  orig: 80, 84
+  offset: 1, 1
+  index: -1
+chan22
+  rotate: false
+  xy: 853, 300
+  size: 119, 241
+  orig: 121, 243
+  offset: 1, 1
+  index: -1
+chan31
+  rotate: false
+  xy: 942, 24
+  size: 57, 63
+  orig: 59, 65
+  offset: 1, 1
+  index: -1
+chan32
+  rotate: true
+  xy: 624, 392
+  size: 149, 227
+  orig: 151, 229
+  offset: 1, 1
+  index: -1
+dat
+  rotate: false
+  xy: 479, 0
+  size: 259, 57
+  orig: 261, 59
+  offset: 1, 1
+  index: -1
+dau
+  rotate: false
+  xy: 414, 363
+  size: 208, 178
+  orig: 210, 180
+  offset: 1, 1
+  index: -1
+qt
+  rotate: false
+  xy: 0, 160
+  size: 412, 381
+  orig: 414, 383
+  offset: 1, 1
+  index: -1
+than1
+  rotate: false
+  xy: 0, 5
+  size: 249, 153
+  orig: 251, 156
+  offset: 1, 2
+  index: -1
+than2
+  rotate: false
+  xy: 414, 179
+  size: 200, 182
+  orig: 203, 184
+  offset: 2, 1
+  index: -1
