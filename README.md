@@ -1,6 +1,6 @@
 # 2D Hero Shooter Platform
 
-# Disclaimer
+# Acknowledgement
 This project was created by **Nguyen Le Minh Duc**\
 Special thanks to the SuperNZT team for supervise me in the making of this project.
 
