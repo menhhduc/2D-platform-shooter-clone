@@ -1,4 +1,4 @@
-# 2d Hero Shooter Platform
+# 2D Hero Shooter Platform
 
 # Disclaimer
 This project was created by **Nguyen Le Minh Duc**\
