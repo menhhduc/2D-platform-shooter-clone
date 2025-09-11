@@ -1,7 +1,7 @@
 # 2d-platform-shooter-clone
 
 # Disclaimer
-This project was created by **Nguyen Le Minh Duc**
+This project was created by **Nguyen Le Minh Duc**\n
 Special thanks to the SuperNZT team for supervise me in the making of this project.
 
 # About
